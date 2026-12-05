@@ -106,7 +106,7 @@ function App() {
       style={{
         minHeight: '100vh',
         backgroundColor: '#0f172a',
-        color: '#f8fafc',
+        color: '#0f172a',
         fontFamily: 'system-ui, -apple-system, sans-serif',
         padding: '2rem 1rem 4rem',
       }}
@@ -114,8 +114,8 @@ function App() {
       <main style={{ maxWidth: '920px', margin: '0 auto' }}>
         <header
           style={{
-            background: 'linear-gradient(135deg, #1e293b 0%, #0f172a 100%)',
-            border: '1px solid #334155',
+            background: 'linear-gradient(135deg, #ffffff 0%, #0f172a 100%)',
+            border: '1px solid #e2e8f0',
             borderRadius: '16px',
             padding: '1.75rem',
             marginBottom: '1.5rem',
@@ -156,8 +156,8 @@ function App() {
             <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
               <div
                 style={{
-                  backgroundColor: '#1e293b',
-                  border: '1px solid #334155',
+                  backgroundColor: '#ffffff',
+                  border: '1px solid #e2e8f0',
                   borderRadius: '12px',
                   padding: '0.6rem 0.9rem',
                   textAlign: 'center',
@@ -170,8 +170,8 @@ function App() {
               </div>
               <div
                 style={{
-                  backgroundColor: '#1e293b',
-                  border: '1px solid #334155',
+                  backgroundColor: '#ffffff',
+                  border: '1px solid #e2e8f0',
                   borderRadius: '12px',
                   padding: '0.6rem 0.9rem',
                   textAlign: 'center',
@@ -205,7 +205,7 @@ function App() {
                 borderRadius: '10px',
                 border: '1px solid #475569',
                 backgroundColor: '#0f172a',
-                color: '#f8fafc',
+                color: '#0f172a',
                 fontSize: '0.95rem',
                 outline: 'none',
               }}
@@ -225,9 +225,9 @@ function App() {
                     style={{
                       padding: '0.55rem 0.9rem',
                       borderRadius: '10px',
-                      border: active ? '1px solid #38bdf8' : '1px solid #334155',
-                      backgroundColor: active ? '#0284c7' : '#1e293b',
-                      color: '#f8fafc',
+                      border: active ? '1px solid #38bdf8' : '1px solid #e2e8f0',
+                      backgroundColor: active ? '#0284c7' : '#ffffff',
+                      color: '#0f172a',
                       fontWeight: 600,
                       cursor: 'pointer',
                       fontSize: '0.88rem',
@@ -244,9 +244,9 @@ function App() {
                 style={{
                   padding: '0.55rem 0.9rem',
                   borderRadius: '10px',
-                  border: onlySaved ? '1px solid #4ade80' : '1px solid #334155',
-                  backgroundColor: onlySaved ? '#15803d' : '#1e293b',
-                  color: '#f8fafc',
+                  border: onlySaved ? '1px solid #4ade80' : '1px solid #e2e8f0',
+                  backgroundColor: onlySaved ? '#15803d' : '#ffffff',
+                  color: '#0f172a',
                   fontWeight: 600,
                   cursor: 'pointer',
                   fontSize: '0.88rem',
@@ -300,8 +300,8 @@ function App() {
         {!loading && !error && filteredOpportunities.length === 0 && (
           <div
             style={{
-              backgroundColor: '#1e293b',
-              border: '1px solid #334155',
+              backgroundColor: '#ffffff',
+              border: '1px solid #e2e8f0',
               borderRadius: '14px',
               padding: '2rem',
               textAlign: 'center',
@@ -341,7 +341,7 @@ function App() {
               padding: '1rem',
               borderRadius: '12px',
               backgroundColor: '#0f172a',
-              border: '1px solid #334155',
+              border: '1px solid #e2e8f0',
               display: 'grid',
               gap: '0.75rem',
             }}
@@ -350,7 +350,7 @@ function App() {
               <select
                 value={formData.category}
                 onChange={(e) => setFormData({ ...formData, category: e.target.value })}
-                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#1e293b', color: '#f8fafc', border: '1px solid #475569' }}
+                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#ffffff', color: '#0f172a', border: '1px solid #475569' }}
               >
                 <option value="Hackathon">Hackathon</option>
                 <option value="Internship">Internship</option>
@@ -362,34 +362,34 @@ function App() {
                 placeholder="Title (e.g., SIH / React Intern)*"
                 value={formData.title}
                 onChange={(e) => setFormData({ ...formData, title: e.target.value })}
-                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#1e293b', color: '#f8fafc', border: '1px solid #475569' }}
+                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#ffffff', color: '#0f172a', border: '1px solid #475569' }}
               />
               <input
                 type="text"
                 placeholder="Organization / Platform*"
                 value={formData.organization}
                 onChange={(e) => setFormData({ ...formData, organization: e.target.value })}
-                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#1e293b', color: '#f8fafc', border: '1px solid #475569' }}
+                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#ffffff', color: '#0f172a', border: '1px solid #475569' }}
               />
               <input
                 type="date"
                 value={formData.deadline}
                 onChange={(e) => setFormData({ ...formData, deadline: e.target.value })}
-                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#1e293b', color: '#f8fafc', border: '1px solid #475569' }}
+                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#ffffff', color: '#0f172a', border: '1px solid #475569' }}
               />
               <input
                 type="text"
                 placeholder="Location (e.g., Online / Bengaluru)"
                 value={formData.location}
                 onChange={(e) => setFormData({ ...formData, location: e.target.value })}
-                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#1e293b', color: '#f8fafc', border: '1px solid #475569' }}
+                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#ffffff', color: '#0f172a', border: '1px solid #475569' }}
               />
               <input
                 type="text"
                 placeholder="Stipend / Prize / Free"
                 value={formData.stipendOrReward}
                 onChange={(e) => setFormData({ ...formData, stipendOrReward: e.target.value })}
-                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#1e293b', color: '#f8fafc', border: '1px solid #475569' }}
+                style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#ffffff', color: '#0f172a', border: '1px solid #475569' }}
               />
             </div>
             <textarea
@@ -397,7 +397,7 @@ function App() {
               placeholder="Short description, eligibility, or official portal details..."
               value={formData.description}
               onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-              style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#1e293b', color: '#f8fafc', border: '1px solid #475569' }}
+              style={{ padding: '0.6rem', borderRadius: '8px', backgroundColor: '#ffffff', color: '#0f172a', border: '1px solid #475569' }}
             />
             <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.6rem' }}>
               <button
@@ -434,8 +434,8 @@ function App() {
               <article
                 key={item.id}
                 style={{
-                  backgroundColor: '#1e293b',
-                  border: '1px solid #334155',
+                  backgroundColor: '#ffffff',
+                  border: '1px solid #e2e8f0',
                   borderRadius: '14px',
                   padding: '1.15rem',
                   display: 'flex',
@@ -500,7 +500,7 @@ function App() {
                       style={{
                         marginTop: '0.75rem',
                         paddingTop: '0.75rem',
-                        borderTop: '1px solid #334155',
+                        borderTop: '1px solid #e2e8f0',
                         fontSize: '0.88rem',
                         color: '#e2e8f0',
                       }}
@@ -533,7 +533,7 @@ function App() {
                       borderRadius: '9px',
                       border: '1px solid #475569',
                       backgroundColor: '#0f172a',
-                      color: '#f8fafc',
+                      color: '#0f172a',
                       fontWeight: 600,
                       fontSize: '0.85rem',
                       cursor: 'pointer',

@@ -18,7 +18,8 @@ let opportunities = [
     location: 'Pan-India (Nodal Centers / Online)',
     stipendOrReward: '₹1,00,000 per winning team',
     description:
-      'India’s flagship national student hackathon. Form a 6-member college team (including at least 1 female member) and nominate via your college SPOC on sih.gov.in.'
+      'India’s flagship national student hackathon. Form a 6-member college team (including at least 1 female member) and nominate via your college SPOC on sih.gov.in.',
+    applyUrl: 'https://www.sih.gov.in/'
   },
   {
     id: 2,
@@ -29,7 +30,8 @@ let opportunities = [
     location: 'Online + Bengaluru Finale',
     stipendOrReward: '₹1,50,000 Prizes + Direct SDE Intern/Full-Time Interviews',
     description:
-      'National engineering campus challenge for B.Tech/B.E./M.Tech students across India featuring coding rounds, system design, and prototype evaluation.'
+      'National engineering campus challenge for B.Tech/B.E./M.Tech students across India featuring coding rounds, system design, and prototype evaluation.',
+    applyUrl: 'https://unstop.com/'
   },
   {
     id: 3,
@@ -40,7 +42,8 @@ let opportunities = [
     location: 'Online',
     stipendOrReward: '$10,000 Prize Pool + Direct TCS Digital/Prime Interviews',
     description:
-      'India’s largest competitive programming contest for college students graduating in 2027/2028. Register on TCS NextStep / CodeVita portal.'
+      'India’s largest competitive programming contest for college students graduating in 2027/2028. Register on TCS NextStep / CodeVita portal.',
+    applyUrl: 'https://codevita.tcsapps.com/'
   },
   {
     id: 4,
@@ -51,7 +54,8 @@ let opportunities = [
     location: 'Bengaluru / Online',
     stipendOrReward: '$50,000+ Bounties & Grants',
     description:
-      'Build Web3, AI agents, and open-source developer tools with mentorship from Indian startup founders. Apply with your GitHub profile on devfolio.co.'
+      'Build Web3, AI agents, and open-source developer tools with mentorship from Indian startup founders. Apply with your GitHub profile on devfolio.co.',
+    applyUrl: 'https://ethindia.co/'
   },
   {
     id: 5,
@@ -62,7 +66,8 @@ let opportunities = [
     location: 'Remote (Work from Home)',
     stipendOrReward: '$1,500 - $3,000 Stipend (approx. ₹1.25L - ₹2.5L)',
     description:
-      'Contribute to open-source organizations under mentor guidance. Start contributing to beginner issues early to boost selection chances.'
+      'Contribute to open-source organizations under mentor guidance. Start contributing to beginner issues early to boost selection chances.',
+    applyUrl: 'https://summerofcode.withgoogle.com/'
   },
   {
     id: 6,
@@ -73,7 +78,8 @@ let opportunities = [
     location: 'Bengaluru / Hybrid',
     stipendOrReward: '₹25,000 - ₹40,000 / month',
     description:
-      'Build scalable React frontends and Node.js/MongoDB microservices with production code reviews and PPO opportunity.'
+      'Build scalable React frontends and Node.js/MongoDB microservices with production code reviews and PPO opportunity.',
+    applyUrl: 'https://internshala.com/'
   },
   {
     id: 7,
@@ -84,7 +90,8 @@ let opportunities = [
     location: 'New Delhi / Remote',
     stipendOrReward: '₹10,000 / month + Govt. Certificate',
     description:
-      'Work on e-Governance, cybersecurity, and public digital infrastructure projects across India. Apply via internship.aicte-india.org.'
+      'Work on e-Governance, cybersecurity, and public digital infrastructure projects across India. Apply via internship.aicte-india.org.',
+    applyUrl: 'https://www.linkedin.com/jobs/'
   },
   {
     id: 8,
@@ -95,7 +102,8 @@ let opportunities = [
     location: 'Chennai / Tenkasi (On-site)',
     stipendOrReward: '₹8.4 LPA - ₹12 LPA',
     description:
-      'Off-campus fresher hiring focused on strong problem-solving, C/C++/Java/Python fundamentals, and clean application building.'
+      'Off-campus fresher hiring focused on strong problem-solving, C/C++/Java/Python fundamentals, and clean application building.',
+    applyUrl: 'https://www.naukri.com/'
   },
   {
     id: 9,
@@ -106,7 +114,8 @@ let opportunities = [
     location: 'Pune / Hyderabad / Bengaluru',
     stipendOrReward: '₹4.5 LPA - ₹6.5 LPA',
     description:
-      'Entry-level full-stack, cloud, and testing roles for B.Tech, BCA, and MCA graduates across India.'
+      'Entry-level full-stack, cloud, and testing roles for B.Tech, BCA, and MCA graduates across India.',
+    applyUrl: 'https://www.coursera.org/'
   },
   {
     id: 10,
@@ -117,7 +126,8 @@ let opportunities = [
     location: 'Online (Free Enrollment)',
     stipendOrReward: 'Free Course + IIT Certificate (Optional Exam)',
     description:
-      '8-week structured university-grade course by IIT professors covering Python, DSA, and algorithmic thinking on swayam.gov.in.'
+      '8-week structured university-grade course by IIT professors covering Python, DSA, and algorithmic thinking on swayam.gov.in.',
+    applyUrl: 'https://www.udemy.com/'
   },
   {
     id: 11,
@@ -128,7 +138,8 @@ let opportunities = [
     location: 'Online (Live & Recorded)',
     stipendOrReward: '100% Free + Official ISRO Certificate',
     description:
-      'Free outreach certification program by IIRS-ISRO Dehradun for Indian college students interested in remote sensing, Python, and AI.'
+      'Free outreach certification program by IIRS-ISRO Dehradun for Indian college students interested in remote sensing, Python, and AI.',
+    applyUrl: 'https://iirs.gov.in/Edusat-News'
   },
   {
     id: 12,
@@ -139,7 +150,8 @@ let opportunities = [
     location: 'Online (Self-Paced)',
     stipendOrReward: '100% Free Verified Certificate',
     description:
-      'Master C, Python, SQL, HTML, CSS, JavaScript, and React with hands-on projects for your developer portfolio.'
+      'Master C, Python, SQL, HTML, CSS, JavaScript, and React with hands-on projects for your developer portfolio.',
+    applyUrl: 'https://cs50.harvard.edu/'
   }
 ];
 
@@ -148,7 +160,7 @@ app.get('/api/opportunities', (req, res) => {
 });
 
 app.post('/api/opportunities', (req, res) => {
-  const { category, title, organization, deadline, location, stipendOrReward, description } = req.body;
+  const { category, title, organization, deadline, location, stipendOrReward, description, applyUrl } = req.body;
 
   if (!category || !title || !organization || !deadline) {
     return res.status(400).json({ message: 'Category, title, organization, and deadline are required.' });
@@ -162,7 +174,8 @@ app.post('/api/opportunities', (req, res) => {
     deadline,
     location: location || 'Online',
     stipendOrReward: stipendOrReward || 'Certificate / Experience',
-    description: description || 'Student opportunity listed on Career Hive.'
+    description: description || 'Student opportunity listed on Career Hive.',
+    applyUrl: (applyUrl && applyUrl.trim()) || 'https://unstop.com/'
   };
 
   opportunities.unshift(newOpportunity);
