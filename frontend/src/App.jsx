@@ -17,7 +17,7 @@ function App() {
   const [formData, setFormData] = useState({ category: 'Hackathon', title: '', organization: '', deadline: '', location: '', stipendOrReward: '', description: '' });
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/opportunities')
+    fetch('https://career-hive-rhmg.onrender.com/api/opportunities')
       .then((res) => {
         if (!res.ok) throw new Error('API request failed');
         return res.json();
@@ -53,7 +53,7 @@ function App() {
     setSubmitting(true);
     setBannerMessage('');
     try {
-      const res = await fetch('http://localhost:5000/api/opportunities', {
+      const res = await fetch('https://career-hive-rhmg.onrender.com/api/opportunities', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
